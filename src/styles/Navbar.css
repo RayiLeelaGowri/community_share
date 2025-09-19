@@ -1,0 +1,23 @@
+.navbar {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 15px 30px;
+  background: #142822; /* Dark green */
+  border-bottom: 2px solid #a8ff60; /* Light green accent line */
+position: sticky;
+top: 0;
+z-index: 1000;
+}
+
+.navbar a {
+text-decoration: none;
+  color: #ffb347; /* Orange accent */
+font-weight: bold;
+margin: 0 12px;
+transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #a8ff60; /* Light green hover */
+}
