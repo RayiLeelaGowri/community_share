@@ -16,7 +16,7 @@ return (
     <div
     style={{
         minHeight: "100vh",
-        backgroundColor: "#f2f2f2", // Light background
+        backgroundColor: "#EAF3F0", 
     }}
     >
       {/* Header */}
@@ -25,15 +25,15 @@ return (
         display: "flex",
         justifyContent: "center",
         alignItems: "center",
-          backgroundColor: "#2e5d45", // Dark green
+        backgroundColor: "#1a2238", 
         padding: "15px 30px",
-          borderBottom: "3px solid #ffa500", // Orange accent
+        borderBottom: "3px solid #A6C3BF", 
         borderRadius: "0 0 10px 10px",
-        boxShadow: "0 4px 8px rgba(0, 0, 0, 0.3)",
+        boxShadow: "0 4px 8px rgba(25, 23, 52, 0.5)", 
         marginBottom: "50px",
         }}
     >
-        <h1 style={{ color: "#ffa500", fontSize: "28px", fontWeight: "bold", margin: 0 }}>
+        <h1 style={{ color: "#A6C3BF", fontSize: "28px", fontWeight: "bold", margin: 0 }}>
         Neighbourhood Resource Pool – Share & Save
         </h1>
     </header>
@@ -49,17 +49,17 @@ return (
     >
         <div
         style={{
-            backgroundColor: "#2e5d45",  
+            backgroundColor: "#1a2238",  
             padding: "40px",
             borderRadius: "15px",
             maxWidth: "400px",
             width: "100%",
-            boxShadow: "0 0 15px rgba(0,0,0,0.5)",
-            color: "#d9f0d9",  
+            boxShadow: "0 0 15px rgba(25, 23, 52, 0.5)", 
+            color: "#EAF3F0",  
             textAlign: "center",
         }}
         >
-        <h1 style={{ color: "#ffa500", marginBottom: "20px" }}>Login</h1>
+        <h1 style={{ color: "#A6C3BF", marginBottom: "20px" }}>Login</h1>
         <form onSubmit={handleLogin}>
             <input
             type="email"
@@ -72,7 +72,7 @@ return (
                 padding: "12px",
                 margin: "10px 0",
                 borderRadius: "6px",
-                border: "none",
+                border: "1px solid #A6C3BF",
                 outline: "none",
             }}
             />
@@ -87,15 +87,15 @@ return (
                 padding: "12px",
                 margin: "10px 0",
                 borderRadius: "6px",
-                border: "none",
+                border: "1px solid #A6C3BF",
                 outline: "none",
             }}
             />
             <button
             type="submit"
             style={{
-                backgroundColor: "#ffa500",
-                color: "#1b3a2f",
+                backgroundColor: "#A6C3BF", 
+                color: "#191734",          
                 padding: "12px 20px",
                 border: "none",
                 borderRadius: "6px",

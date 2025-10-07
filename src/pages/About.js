@@ -5,17 +5,17 @@ return (
     <div style={{ padding: "50px", textAlign: "center" }}>
     <div
         style={{
-        backgroundColor: "#2e5d45",
+        backgroundColor: "#1a2238",
         padding: "40px",
         borderRadius: "15px",
         maxWidth: "1000px",
         margin: "0 auto",
         boxShadow: "0 0 15px rgba(0,0,0,0.5)",
-        color: "#d9f0d9",
+        color: "#e9f2ef",
         lineHeight: "1.6",
         }}
     >
-        <h1 style={{ color: "#ffa500", marginBottom: "20px" }}>
+        <h1 style={{ color: "#9daaf2", marginBottom: "20px" }}>
         About Neighbourhood Resource Pool
         </h1>
         <p>

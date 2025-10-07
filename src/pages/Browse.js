@@ -12,7 +12,8 @@ const items = [
 
 return (
     <div>
-    <h2>Browse Items</h2>
+    <b><h1 style={{ color: "#1a2238", textAlign: "center" , marginTop: "20px"}}>
+    Browse Items</h1></b>
     <div className="items-grid">
         {items.map((item) => (
         <div key={item.id} className="item-card">

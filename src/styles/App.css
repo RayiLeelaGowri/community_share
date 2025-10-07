@@ -1,7 +1,7 @@
-/* Navbar / Header */
+
 .custom-navbar {
-  background-color: #2e5d45 !important; /* Dark green */
-  border-bottom: 3px solid #ffa500; /* Orange accent */
+  background-color: #1B1833 !important; 
+  border-bottom: 3px solid #A2C2BD; 
   border-radius: 0 0 10px 10px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
   padding: 10px 20px;
@@ -9,33 +9,33 @@
 }
 
 .custom-navbar .navbar-brand {
-  color: #ffa500 !important; /* Orange logo text */
+  color: #A2C2BD !important; 
   font-weight: bold;
   font-size: 24px;
 }
 
 .custom-navbar .nav-link {
-  color: #d9f0d9 !important; /* Light green links */
+  color: #E9F2EF !important; 
   font-weight: bold;
   margin-left: 15px;
   transition: 0.3s;
 }
 
 .custom-navbar .nav-link:hover {
-  color: #ffb733 !important; /* Bright orange on hover */
+  color: #6B858E !important; 
 }
 
 .custom-navbar .navbar-toggler {
-  border-color: #ffa500;
+  border-color: #A2C2BD;
 }
 
 .custom-navbar .navbar-toggler-icon {
-  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255,183,51, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(162,194,189, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
 }
 
 .custom-btn {
-  background-color: #2e5d45; /* Orange background */
-  color: #f1f3f2; /* Dark green text */
+  background-color: #6B858E; 
+  color: #F5F9F7; 
   padding: 12px 20px;
   border: none;
   border-radius: 6px;
@@ -45,5 +45,5 @@
 }
 
 .custom-btn:hover {
-  background-color: #ffb733; /* Bright orange on hover */
+  background-color: #A2C2BD; 
 }

@@ -22,8 +22,8 @@ const inputStyle = {
     borderRadius: "6px",
     border: "none",
     outline: "none",
-    backgroundColor: "#e0e7e5ff",
-    color: "#1b3a2f",
+    backgroundColor: "#EAF3F0",  
+    color: "#1a2238",             
 };
 
 return (
@@ -34,21 +34,21 @@ return (
         justifyContent: "center",
         alignItems: "center",
         padding: "20px",
-        backgroundColor: "#f2f5f4ff",
+        backgroundColor: "#e9f2ef",   
     }}
     >
     <div
         style={{
-        backgroundColor: "#2e5d45",
+        backgroundColor: "#1a2238",   
         padding: "40px",
         borderRadius: "15px",
         maxWidth: "500px",
         width: "100%",
         boxShadow: "0 0 15px rgba(0,0,0,0.5)",
-        color: "#1b3a2f",
+        color: "#e9f2ef",             
         }}
     >
-        <h1 style={{ color: "#ffa500", textAlign: "center", marginBottom: "20px" }}>
+        <h1 style={{ color: "#e9f2ef", textAlign: "center", marginBottom: "20px" }}>
         Add New Item
         </h1>
         <form onSubmit={handleSubmit}>
@@ -86,8 +86,8 @@ return (
         <button
             type="submit"
             style={{
-            backgroundColor: "#ffa500",
-            color: "#1b3a2f",
+            backgroundColor: "#9daaf2",   
+            color: "#1a2238",             
             padding: "12px 20px",
             border: "none",
             borderRadius: "6px",
@@ -107,3 +107,4 @@ return (
 }
 
 export default AddItem;
+
